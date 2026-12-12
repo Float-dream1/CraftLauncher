@@ -1,6 +1,6 @@
 # Craft Launcher
 
-![build](https://github.com/OWNER/REPO/actions/workflows/build.yml/badge.svg)
+![build](https://github.com/Float-dream1/CraftLauncher/actions/workflows/build.yml/badge.svg)
 ![license](https://img.shields.io/badge/license-MIT-black)
 
 A Minecraft launcher built with **Java 21 + JavaFX 21**, featuring a Material 3 (Android-like) UI
