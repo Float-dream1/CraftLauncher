@@ -1,0 +1,63 @@
+/* Material 3 green, dark scheme. */
+
+.root-pane {
+    -m3-surface: #0f1412;
+    -m3-surface-container-low: #151c18;
+    -m3-surface-container: #1a221e;
+    -m3-surface-container-high: #232c27;
+    -m3-surface-container-highest: #2d3832;
+    -m3-on-surface: #e6ece7;
+    -m3-on-surface-variant: #a9b4ac;
+    -m3-outline: #77837a;
+    -m3-outline-variant: #3a4540;
+
+    -m3-primary: #62dd8b;
+    -m3-on-primary: #082912;
+    -m3-primary-container: #1c4a2c;
+    -m3-on-primary-container: #b9f4c8;
+    -m3-secondary: #b8d8c0;
+    -m3-secondary-container: #2b4434;
+    -m3-on-secondary-container: #d6f2dd;
+    -m3-tertiary: #9fd6e8;
+    -m3-error: #ffb4ab;
+    -m3-error-container: #5c1e1a;
+    -m3-on-error-container: #ffdad6;
+
+    -m3-ripple: rgba(255, 255, 255, 0.10);
+    -m3-scrim: rgba(0, 0, 0, 0.62);
+    -m3-inverse-surface: #dce5de;
+    -m3-inverse-on-surface: #1a211d;
+
+    -m3-hero-a: #2b8f56;
+    -m3-hero-b: #12392a;
+    -m3-on-hero: #ffffff;
+    -m3-on-hero-variant: rgba(255, 255, 255, 0.74);
+    -m3-hero-chip: rgba(255, 255, 255, 0.16);
+
+    -m3-cube-top: #7fce55;
+    -m3-cube-top-light: #87d55f;
+    -m3-cube-left: #64452b;
+    -m3-cube-left-grass: #5fae3c;
+    -m3-cube-right: #4f3621;
+    -m3-cube-right-grass: #4d9830;
+
+    -m3-accent-a-bg: #1c4a2c;
+    -m3-accent-a-fg: #b9f4c8;
+    -m3-accent-b-bg: #1d3855;
+    -m3-accent-b-fg: #cfe4ff;
+    -m3-accent-c-bg: #3b2a58;
+    -m3-accent-c-fg: #e8d6ff;
+    -m3-accent-d-bg: #553417;
+    -m3-accent-d-fg: #ffdcb4;
+    -m3-accent-e-bg: #55223a;
+    -m3-accent-e-fg: #ffd3e4;
+}
+
+/* Dark scheme keeps surfaces flat: shadows read as mud on dark backgrounds. */
+.card,
+.version-row,
+.download-card,
+.account-card-row,
+.empty-state {
+    -fx-effect: null;
+}

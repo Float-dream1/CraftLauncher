@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+
+# 打包产物与工具
+dist/
+tools/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+out/
+bin/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 日志与临时产物
+*.log
+hs_err_pid*
+replay_pid*
